@@ -1,0 +1,32 @@
+<div class="container animate-fade-in">
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1>Groceries delivered in 10 minutes</h1>
+      <p>ApnaMart brings the store to your door. Fresh produce, daily essentials, and more.</p>
+      <a routerLink="/products" class="btn btn-primary hero-btn">Shop Now</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80" alt="Groceries">
+    </div>
+  </section>
+
+  <section class="categories-section">
+    <h2 class="section-title">Shop by Category</h2>
+    <div class="categories-grid">
+      <a *ngFor="let cat of categories" [routerLink]="['/products']" [queryParams]="{category: cat.name}" class="category-card">
+        <div class="cat-icon">{{ cat.icon }}</div>
+        <div class="cat-name">{{ cat.name }}</div>
+      </a>
+    </div>
+  </section>
+
+  <section class="featured-section">
+    <div class="section-header">
+      <h2 class="section-title">Featured Products</h2>
+      <a routerLink="/products" class="view-all">View All</a>
+    </div>
+    <div class="products-grid">
+      <app-product-card *ngFor="let product of featuredProducts" [product]="product"></app-product-card>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,56 @@
+<div class="container page-container animate-fade-in">
+  <a routerLink="/products" class="back-link">← Back to Products</a>
+
+  <div *ngIf="loading" class="loading">Loading product details...</div>
+
+  <div class="product-details-content" *ngIf="!loading && product">
+    <div class="image-section">
+      <img [src]="product.image" [alt]="product.name">
+    </div>
+
+    <div class="info-section">
+      <div class="category-tag">{{ product.category }}</div>
+      <h1>{{ product.name }}</h1>
+      <div class="product-time">⏱️ Delivery in 10 minutes</div>
+      
+      <div class="price-section">
+        <div class="price">₹{{ product.price }}</div>
+        <div class="unit">MRP inclusive of all taxes</div>
+      </div>
+
+      <div class="action-section">
+        <button class="btn btn-primary add-btn" *ngIf="quantity === 0" (click)="addToCart()">
+          Add to Cart
+        </button>
+        
+        <div class="quantity-control" *ngIf="quantity > 0">
+          <button class="qty-btn" (click)="updateQuantity(-1)">-</button>
+          <span class="qty-val">{{ quantity }}</span>
+          <button class="qty-btn" (click)="updateQuantity(1)">+</button>
+        </div>
+      </div>
+
+      <div class="description-section">
+        <h3>Product Description</h3>
+        <p>{{ product.description }}</p>
+      </div>
+      
+      <div class="delivery-info">
+        <div class="info-item">
+          <span class="icon">🚚</span>
+          <div>
+            <h4>Superfast Delivery</h4>
+            <p>Get your order delivered to your doorstep at the earliest.</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="icon">🛡️</span>
+          <div>
+            <h4>Best Prices & Offers</h4>
+            <p>Best price destination with offers directly from the manufacturers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

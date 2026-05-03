@@ -1,0 +1,190 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Fresh Apples (1kg)",
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6fd6c?auto=format&fit=crop&w=400&q=80",
+      "category": "Fruits",
+      "description": "Crisp and sweet red apples."
+    },
+    {
+      "id": "2",
+      "name": "Bananas (1 Dozen)",
+      "price": 60,
+      "image": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?auto=format&fit=crop&w=400&q=80",
+      "category": "Fruits",
+      "description": "Fresh yellow bananas."
+    },
+    {
+      "id": "3",
+      "name": "Amul Taaza Milk 1L",
+      "price": 65,
+      "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=400&q=80",
+      "category": "Dairy",
+      "description": "Toned milk, pasteurized."
+    },
+    {
+      "id": "4",
+      "name": "Whole Wheat Bread",
+      "price": 40,
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+      "category": "Bakery",
+      "description": "Freshly baked whole wheat bread."
+    },
+    {
+      "id": "5",
+      "name": "Fresh Tomatoes (1kg)",
+      "price": 30,
+      "image": "https://images.unsplash.com/photo-1546094096-0df4fca14aeb?auto=format&fit=crop&w=400&q=80",
+      "category": "Vegetables",
+      "description": "Red and juicy tomatoes."
+    },
+    {
+      "id": "6",
+      "name": "Potatoes (1kg)",
+      "price": 35,
+      "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+      "category": "Vegetables",
+      "description": "Fresh farm potatoes."
+    },
+    {
+      "id": "7",
+      "name": "Onions (1kg)",
+      "price": 40,
+      "image": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=400&q=80",
+      "category": "Vegetables",
+      "description": "Red onions."
+    },
+    {
+      "id": "8",
+      "name": "Eggs (12 Pcs)",
+      "price": 80,
+      "image": "https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=400&q=80",
+      "category": "Dairy",
+      "description": "Farm fresh eggs."
+    },
+    {
+      "id": "9",
+      "name": "Amul Butter (100g)",
+      "price": 54,
+      "image": "https://images.unsplash.com/photo-1588195538326-c5b1e9f6f5b4?auto=format&fit=crop&w=400&q=80",
+      "category": "Dairy",
+      "description": "Pasteurised butter."
+    },
+    {
+      "id": "10",
+      "name": "Fresh Paneer (200g)",
+      "price": 85,
+      "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc0?auto=format&fit=crop&w=400&q=80",
+      "category": "Dairy",
+      "description": "Soft and fresh paneer."
+    },
+    {
+      "id": "11",
+      "name": "Carrots (500g)",
+      "price": 25,
+      "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=400&q=80",
+      "category": "Vegetables",
+      "description": "Crunchy orange carrots."
+    },
+    {
+      "id": "12",
+      "name": "Spinach / Palak (250g)",
+      "price": 20,
+      "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=400&q=80",
+      "category": "Vegetables",
+      "description": "Fresh green spinach leaves."
+    },
+    {
+      "id": "13",
+      "name": "Aashirvaad Whole Wheat Atta (5kg)",
+      "price": 210,
+      "image": "https://plus.unsplash.com/premium_photo-1675342743513-56839aa8eeb7?auto=format&fit=crop&w=400&q=80",
+      "category": "Staples",
+      "description": "100% whole wheat atta."
+    },
+    {
+      "id": "14",
+      "name": "Basmati Rice (1kg)",
+      "price": 140,
+      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+      "category": "Staples",
+      "description": "Premium long grain basmati rice."
+    },
+    {
+      "id": "15",
+      "name": "Toor Dal (1kg)",
+      "price": 160,
+      "image": "https://images.unsplash.com/photo-1585934524823-3b56a1b920e8?auto=format&fit=crop&w=400&q=80",
+      "category": "Staples",
+      "description": "Unpolished toor dal."
+    },
+    {
+      "id": "16",
+      "name": "Refined Sugar (1kg)",
+      "price": 50,
+      "image": "https://images.unsplash.com/photo-1622484211148-de1f7c5c0a34?auto=format&fit=crop&w=400&q=80",
+      "category": "Staples",
+      "description": "Pure white refined sugar."
+    }
+  ],
+  "users": [
+    {
+      "id": "1777310060468",
+      "username": "sajiyanazir2815@gmail.com",
+      "password": "$2b$10$CQP4eD72emaiGVIWQqwlGu87TLLwN8PNeObTdTMdKICryeMl.M22S"
+    },
+    {
+      "id": "1777812089423",
+      "phone": "+919263815041"
+    }
+  ],
+  "carts": {
+    "1777310060468": [
+      {
+        "productId": "2",
+        "quantity": 1
+      },
+      {
+        "productId": "3",
+        "quantity": 1
+      }
+    ],
+    "1777812089423": [
+      {
+        "productId": "2",
+        "quantity": 1
+      },
+      {
+        "productId": "3",
+        "quantity": 1
+      },
+      {
+        "productId": "7",
+        "quantity": 1
+      },
+      {
+        "productId": "8",
+        "quantity": 2
+      }
+    ]
+  },
+  "staff": [
+    {
+      "id": "admin_1",
+      "email": "admin@apnamart.com",
+      "password": "admin",
+      "role": "admin",
+      "name": "Super Admin"
+    },
+    {
+      "id": "delivery_1",
+      "email": "delivery@apnamart.com",
+      "password": "delivery",
+      "role": "delivery",
+      "name": "Delivery Agent 1"
+    }
+  ],
+  "orders": []
+}

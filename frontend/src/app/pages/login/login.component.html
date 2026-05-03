@@ -1,0 +1,81 @@
+<div class="auth-container animate-fade-in">
+  <div class="auth-card">
+    
+    <div class="mode-toggle">
+      <button [class.active]="loginMode === 'customer'" (click)="switchMode('customer')">Customer</button>
+      <button [class.active]="loginMode === 'staff'" (click)="switchMode('staff')">Staff Login</button>
+    </div>
+
+    <div class="auth-header">
+      <h2 *ngIf="loginMode === 'customer'">India's last minute app</h2>
+      <h2 *ngIf="loginMode === 'staff'">Staff Portal</h2>
+      <p>Log in to continue</p>
+    </div>
+
+    <div class="error-msg" *ngIf="error">
+      {{ error }}
+    </div>
+
+    <ng-container *ngIf="loginMode === 'customer'">
+      <!-- Step 1: Phone Number -->
+      <form (ngSubmit)="sendOtp()" class="auth-form" *ngIf="step === 1">
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <div class="phone-input-wrapper">
+            <span class="country-code">+91</span>
+            <input type="tel" id="phone" name="phone" [(ngModel)]="phone" placeholder="Enter mobile number" required pattern="[0-9]{10}">
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary submit-btn" [disabled]="isLoading">
+          {{ isLoading ? 'Sending...' : 'Continue' }}
+        </button>
+      </form>
+
+      <!-- Step 2: Verify OTP -->
+      <form (ngSubmit)="verifyOtp()" class="auth-form" *ngIf="step === 2">
+        <div class="otp-header">
+          <p>Enter the 6-digit code sent to</p>
+          <div class="phone-sent">
+            <strong>{{ phone }}</strong>
+            <button type="button" class="edit-btn" (click)="step = 1; error = ''">✎ Edit</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="otp">Enter OTP</label>
+          <input type="text" id="otp" name="otp" [(ngModel)]="otp" placeholder="Enter OTP (e.g. 123456)" required maxlength="6">
+        </div>
+
+        <button type="submit" class="btn btn-primary submit-btn" [disabled]="isLoading">
+          {{ isLoading ? 'Verifying...' : 'Verify OTP' }}
+        </button>
+      </form>
+    </ng-container>
+
+    <ng-container *ngIf="loginMode === 'staff'">
+      <form (ngSubmit)="loginStaff()" class="auth-form">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" [(ngModel)]="email" placeholder="admin@apnamart.com" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" [(ngModel)]="password" placeholder="Enter password" required>
+        </div>
+
+        <div class="sample-creds">
+          <small><b>Admin:</b> admin&#64;apnamart.com / admin</small><br>
+          <small><b>Delivery:</b> delivery&#64;apnamart.com / delivery</small>
+        </div>
+
+        <button type="submit" class="btn btn-primary submit-btn" [disabled]="isLoading">
+          {{ isLoading ? 'Logging in...' : 'Login as Staff' }}
+        </button>
+      </form>
+    </ng-container>
+    
+    <p class="terms" *ngIf="loginMode === 'customer'">By continuing, you agree to our Terms of service & Privacy policy</p>
+
+  </div>
+</div>

@@ -1,0 +1,105 @@
+<div class="container page-container animate-fade-in">
+  
+  <div *ngIf="loading" class="loading">Loading your cart...</div>
+
+  <div *ngIf="!loading && cartItems.length === 0" class="empty-cart">
+    <img src="https://cdn-icons-png.flaticon.com/512/11329/11329060.png" alt="Empty Cart" class="empty-icon-img">
+    <h3>You don't have any items in your cart</h3>
+    <p>Your favourite items are just a click away</p>
+    <a routerLink="/products" class="btn btn-primary mt-3">Start Shopping</a>
+  </div>
+
+  <div *ngIf="!loading && cartItems.length > 0" class="cart-content">
+    
+    <div class="cart-main">
+      <div class="delivery-banner">
+        <div class="delivery-icon">⏱️</div>
+        <div class="delivery-text">
+          <h4>Delivery in 10 minutes</h4>
+          <p>Shipment of {{ cartItems.length }} item{{cartItems.length > 1 ? 's' : ''}}</p>
+        </div>
+      </div>
+
+      <div class="cart-items">
+        <div class="cart-item" *ngFor="let item of cartItems">
+          <div class="item-img">
+            <img [src]="item.product.image" [alt]="item.product.name">
+          </div>
+          <div class="item-details">
+            <h4>{{ item.product.name }}</h4>
+            <p class="item-weight">1 unit</p>
+            <div class="item-price">₹{{ item.product.price }}</div>
+          </div>
+          <div class="quantity-control">
+            <button class="qty-btn" (click)="updateQuantity(item.product.id, item.quantity, -1)">-</button>
+            <span class="qty-val">{{ item.quantity }}</span>
+            <button class="qty-btn" (click)="updateQuantity(item.product.id, item.quantity, 1)">+</button>
+          </div>
+          <div class="item-total">
+            ₹{{ item.product.price * item.quantity }}
+          </div>
+        </div>
+      </div>
+      
+      <div class="policy-box">
+        <h4>Cancellation Policy</h4>
+        <p>Orders cannot be cancelled once packed for delivery. In case of unexpected delays, a refund will be provided, if applicable.</p>
+      </div>
+    </div>
+
+    <div class="cart-sidebar">
+      <div class="coupon-section">
+        <div class="coupon-icon">🎫</div>
+        <div class="coupon-info">
+          <h4>Avail Offers / Coupons</h4>
+          <p>No coupons available right now.</p>
+        </div>
+        <button class="arrow-btn">›</button>
+      </div>
+
+      <div class="cart-summary">
+        <h3>Bill Details</h3>
+        
+        <div class="summary-row">
+          <span class="row-label">
+            <span class="icon">🛒</span> Item Total
+          </span>
+          <span class="row-value">₹{{ totalPrice }}</span>
+        </div>
+        
+        <div class="summary-row">
+          <span class="row-label">
+            <span class="icon">🛵</span> Delivery Charge
+          </span>
+          <span class="row-value">
+            <span class="strike">₹15</span> <span class="free">FREE</span>
+          </span>
+        </div>
+        
+        <div class="summary-row">
+          <span class="row-label">
+            <span class="icon">🛍️</span> Handling Charge
+          </span>
+          <span class="row-value">₹5</span>
+        </div>
+
+        <div class="summary-row total-row">
+          <span>Grand Total</span>
+          <span>₹{{ totalPrice + 5 }}</span>
+        </div>
+      </div>
+
+      <div class="checkout-footer">
+        <div class="checkout-total">
+          <p>PAY USING</p>
+          <h4>Cash on Delivery</h4>
+        </div>
+        <button class="btn btn-primary checkout-btn" (click)="checkout()">
+          Place Order
+          <span class="checkout-amt">₹{{ totalPrice + 5 }}</span>
+        </button>
+      </div>
+      
+    </div>
+  </div>
+</div>

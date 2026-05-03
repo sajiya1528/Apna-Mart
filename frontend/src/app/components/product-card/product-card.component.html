@@ -1,0 +1,23 @@
+<a [routerLink]="['/products', product.id]" class="product-card">
+  <div class="product-image">
+    <img [src]="product.image" [alt]="product.name">
+  </div>
+  <div class="product-info">
+    <div class="product-time">⏱️ 10 MINS</div>
+    <h3 class="product-name">{{ product.name }}</h3>
+    <div class="product-weight">1 unit</div>
+    <div class="product-bottom">
+      <div class="product-price">₹{{ product.price }}</div>
+      
+      <button class="add-btn" *ngIf="quantity === 0" (click)="addToCart($event)">
+        ADD
+      </button>
+      
+      <div class="quantity-control" *ngIf="quantity > 0">
+        <button class="qty-btn" (click)="updateQuantity($event, -1)">-</button>
+        <span class="qty-val">{{ quantity }}</span>
+        <button class="qty-btn" (click)="updateQuantity($event, 1)">+</button>
+      </div>
+    </div>
+  </div>
+</a>

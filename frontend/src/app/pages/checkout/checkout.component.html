@@ -1,0 +1,30 @@
+<div class="checkout-container animate-fade-in">
+  <div class="checkout-card" *ngIf="!isSuccess">
+    <h2>Delivery Address</h2>
+    <form class="address-form" (submit)="placeOrder(); $event.preventDefault()">
+      <div class="form-row">
+        <input type="text" placeholder="First Name" required>
+        <input type="text" placeholder="Last Name" required>
+      </div>
+      <input type="text" placeholder="Street Address" required>
+      <input type="text" placeholder="Apartment, suite, etc. (optional)">
+      <div class="form-row">
+        <input type="text" placeholder="City" required>
+        <input type="text" placeholder="State" required>
+        <input type="text" placeholder="PIN Code" required>
+      </div>
+      <input type="tel" placeholder="Phone Number" required>
+      
+      <button type="submit" class="btn btn-primary place-order-btn" [disabled]="isProcessing">
+        {{ isProcessing ? 'Processing...' : 'Confirm Order & Pay (Cash on Delivery)' }}
+      </button>
+    </form>
+  </div>
+
+  <div class="success-card animate-fade-in" *ngIf="isSuccess">
+    <div class="success-icon">✅</div>
+    <h2>Order Placed Successfully!</h2>
+    <p>Your groceries will be delivered in 10 minutes.</p>
+    <p class="redirect-text">Redirecting to home page...</p>
+  </div>
+</div>

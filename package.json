@@ -1,0 +1,26 @@
+{
+  "name": "apna-mart",
+  "version": "1.0.0",
+  "description": "Apna Mart is a full-stack grocery e-commerce application built with modern web technologies. It features a clean, responsive UI suitable for mobile and desktop, inspired by popular grocery apps like Blinkit and Zepto.",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sajiya1528/Apna-Mart.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sajiya1528/Apna-Mart/issues"
+  },
+  "homepage": "https://github.com/sajiya1528/Apna-Mart#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
