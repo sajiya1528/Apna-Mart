@@ -151,7 +151,12 @@
         "quantity": 1
       }
     ],
-    "1777812089423": []
+    "1777812089423": [
+      {
+        "productId": "4",
+        "quantity": 1
+      }
+    ]
   },
   "staff": [
     {
@@ -226,6 +231,132 @@
       "totalPrice": 330,
       "status": "placed",
       "date": "2026-05-03T13:25:55.420Z"
+    },
+    {
+      "id": "ORD-1777880672855",
+      "userId": "1777812089423",
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 2,
+          "product": {
+            "id": "1",
+            "name": "Fresh Apples (1kg)",
+            "price": 120,
+            "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6fd6c?auto=format&fit=crop&w=400&q=80",
+            "category": "Fruits",
+            "description": "Crisp and sweet red apples."
+          }
+        },
+        {
+          "productId": "2",
+          "quantity": 1,
+          "product": {
+            "id": "2",
+            "name": "Bananas (1 Dozen)",
+            "price": 60,
+            "image": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?auto=format&fit=crop&w=400&q=80",
+            "category": "Fruits",
+            "description": "Fresh yellow bananas."
+          }
+        },
+        {
+          "productId": "3",
+          "quantity": 1,
+          "product": {
+            "id": "3",
+            "name": "Amul Taaza Milk 1L",
+            "price": 65,
+            "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=400&q=80",
+            "category": "Dairy",
+            "description": "Toned milk, pasteurized."
+          }
+        },
+        {
+          "productId": "4",
+          "quantity": 1,
+          "product": {
+            "id": "4",
+            "name": "Whole Wheat Bread",
+            "price": 40,
+            "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+            "category": "Bakery",
+            "description": "Freshly baked whole wheat bread."
+          }
+        },
+        {
+          "productId": "7",
+          "quantity": 1,
+          "product": {
+            "id": "7",
+            "name": "Onions (1kg)",
+            "price": 40,
+            "image": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=400&q=80",
+            "category": "Vegetables",
+            "description": "Red onions."
+          }
+        }
+      ],
+      "totalPrice": 450,
+      "status": "placed",
+      "date": "2026-05-04T07:44:32.858Z"
+    },
+    {
+      "id": "ORD-1779088942450",
+      "userId": "1777812089423",
+      "items": [
+        {
+          "productId": "3",
+          "quantity": 2,
+          "product": {
+            "id": "3",
+            "name": "Amul Taaza Milk 1L",
+            "price": 65,
+            "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=400&q=80",
+            "category": "Dairy",
+            "description": "Toned milk, pasteurized."
+          }
+        },
+        {
+          "productId": "4",
+          "quantity": 1,
+          "product": {
+            "id": "4",
+            "name": "Whole Wheat Bread",
+            "price": 40,
+            "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+            "category": "Bakery",
+            "description": "Freshly baked whole wheat bread."
+          }
+        },
+        {
+          "productId": "8",
+          "quantity": 2,
+          "product": {
+            "id": "8",
+            "name": "Eggs (12 Pcs)",
+            "price": 80,
+            "image": "https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=400&q=80",
+            "category": "Dairy",
+            "description": "Farm fresh eggs."
+          }
+        },
+        {
+          "productId": "2",
+          "quantity": 1,
+          "product": {
+            "id": "2",
+            "name": "Bananas (1 Dozen)",
+            "price": 60,
+            "image": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?auto=format&fit=crop&w=400&q=80",
+            "category": "Fruits",
+            "description": "Fresh yellow bananas."
+          }
+        }
+      ],
+      "totalPrice": 395,
+      "status": "placed",
+      "date": "2026-05-18T07:22:22.450Z"
     }
   ]
 }
